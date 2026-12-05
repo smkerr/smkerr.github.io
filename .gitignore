@@ -17,7 +17,7 @@ pnpm-debug.log*
 .env
 .env.production
 
-# CV build system (local only for now; publish the PDF via `uv run build.py general --publish`)
+# CV source: a private git repo of its own. Publish the short CV with: cd cv && uv run build.py short --publish
 cv/
 
 # Archive
