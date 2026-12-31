@@ -1,25 +1,18 @@
 # smkerr.github.io
 
-Personal site of Steven Kerr, built with [Astro](https://astro.build) and Tailwind CSS, based on the [astro-starter-portfolio](https://github.com/BracoZS/astro-starter-portfolio) template (see [THIRD_PARTY_NOTICES.md](./THIRD_PARTY_NOTICES.md)). Live at <https://smkerr.github.io>.
+My personal website. Live at <https://smkerr.github.io>.
 
-## Development
+## What's on the site
 
-Requires Node 22 or newer and [pnpm](https://pnpm.io).
+- **Home**: a bit about me.
+- **Work**: selected projects and publications, each with its own page.
+- **CV**: a downloadable PDF.
+- **Contact**: how to get in touch.
 
-```
-pnpm install
-pnpm dev       # local dev server at http://localhost:4321
-pnpm build     # type-check (astro check) and build to dist/
-pnpm preview   # preview the production build
-pnpm format    # format with Prettier
-```
+## How it's built
 
-If the dev server shows stale content after you change `src/content.config.ts`, restart it.
+The site is a static build made with [Astro](https://astro.build) and Tailwind CSS, and published to GitHub Pages by GitHub Actions on every push to `main`. Each entry under Work is a Markdown file in [`src/content/work/`](./src/content/work), and site-wide details such as the name, description and social links live in [`src/site.config.ts`](./src/site.config.ts). Fonts are self-hosted.
 
-## Deployment
+## Credits and license
 
-Pushing to `main` triggers `.github/workflows/deploy.yml`, which installs with `pnpm install --frozen-lockfile`, runs `pnpm run build` and publishes `dist/` to GitHub Pages. In the repo's **Settings → Pages**, the source needs to be set to **GitHub Actions** (not the legacy Jekyll build) for this to take effect.
-
-## Tooling
-
-Fonts are self-hosted through `@fontsource` packages (Fraunces, Inter, Space Mono), not loaded from Google. The sitemap comes from `@astrojs/sitemap`. Prettier (with the Astro and Tailwind plugins) formats the code.
+Based on the [astro-starter-portfolio](https://github.com/BracoZS/astro-starter-portfolio) template by BracoZS (see [THIRD_PARTY_NOTICES.md](./THIRD_PARTY_NOTICES.md)). Released under the [MIT License](./LICENSE).
