@@ -6,7 +6,7 @@ export const SITE = {
   email: 'steven.miles.k@gmail.com',
   tagline: 'Data science for evidence-based public policy.',
   description:
-    'Portfolio of Steven Kerr, a data scientist and co-lead of the data science team at CPC Analytics, working on global health and development finance for the WHO and NGOs.',
+    'Steven Kerr is a data scientist working to promote evidence-based public policy.',
   status: 'Based in Berlin, Germany',
   social: [
     { label: 'GitHub', href: 'https://github.com/smkerr' },
