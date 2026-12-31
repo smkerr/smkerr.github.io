@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '@/layouts/BaseLayout.astro';
+import EmailLink from '@/components/EmailLink.astro';
 import { SITE } from '@/site.config';
 ---
 
@@ -15,12 +16,7 @@ import { SITE } from '@/site.config';
 
     <div class="border-line bg-surface mt-8 max-w-xl rounded-lg border p-6">
       <p class="text-ink-soft font-mono text-xs tracking-[0.2em] uppercase">Email</p>
-      <a
-        href={`mailto:${SITE.email}`}
-        class="text-ink hover:text-signal mt-2 block text-lg font-medium break-all"
-      >
-        {SITE.email}
-      </a>
+      <EmailLink class="text-ink hover:text-signal mt-2 block text-lg font-medium break-all" />
     </div>
 
     <ul class="mt-8 flex flex-wrap gap-4">

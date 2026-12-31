@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '@/layouts/BaseLayout.astro';
+import EmailLink from '@/components/EmailLink.astro';
 import { SITE } from '@/site.config';
 import profPic from '@/assets/images/profile.jpg';
 ---
@@ -34,13 +35,13 @@ import profPic from '@/assets/images/profile.jpg';
 
     <p>
       I'm originally from the San Francisco Bay Area and now based in Berlin. Outside of work, I
-      enjoy playing volleyball with my local club and have a penchant for language learning. Passing the German C1 exam in 2026 was a
-      milestone I'm particularly proud of.
+      enjoy playing volleyball with my local club and have a penchant for language learning. Passing
+      the German C1 exam in 2026 was a milestone I'm particularly proud of.
     </p>
 
     <p>
       Have a look at what I've worked on <a href="/work">here</a>, or send me a message at{' '}
-      <a href={`mailto:${SITE.email}`}>{SITE.email}</a>.
+      <EmailLink />.
     </p>
   </article>
 </BaseLayout>

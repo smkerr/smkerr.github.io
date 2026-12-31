@@ -1,0 +1,25 @@
+---
+import { SITE } from '@/site.config';
+
+// Keeps the plain address out of the built HTML to deter basic scrapers. The
+// visible text uses [at] / [dot]; the mailto: link is assembled in the browser.
+const [user, domain] = SITE.email.split('@');
+const label = `${user} [at] ${domain.replaceAll('.', ' [dot] ')}`;
+
+interface Props {
+  class?: string;
+}
+
+const { class: className } = Astro.props;
+---
+
+<a class={className} data-email-user={user} data-email-domain={domain}>{label}</a>
+
+<script>
+  // astro:page-load also fires after view-transition navigations.
+  document.addEventListener('astro:page-load', () => {
+    document.querySelectorAll<HTMLAnchorElement>('a[data-email-user]').forEach((link) => {
+      link.href = `mailto:${link.dataset.emailUser}@${link.dataset.emailDomain}`;
+    });
+  });
+</script>
